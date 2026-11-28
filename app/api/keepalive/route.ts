@@ -2,7 +2,7 @@ import { NextResponse } from "next/server";
 import { db } from "@/lib/server";
 
 /**
- * Hit daily by the Vercel cron in vercel.json. A real query against the database
+ * Hit daily by the "supabase-keepalive" Vercel Schedule in vercel.json. A real query against the database
  * counts as activity, so Supabase does not pause the free-tier project.
  */
 export async function GET(req: Request) {
