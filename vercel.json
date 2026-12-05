@@ -3,7 +3,7 @@
   "regions": ["sin1"],
   "schedules": {
     "supabase-keepalive": {
-      "schedule": "0 3 * * *",
+      "schedule": "0 3,8,13,18,23 * * *",
       "path": "/api/keepalive",
       "requestMethod": "GET"
     }
